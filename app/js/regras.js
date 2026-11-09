@@ -63,7 +63,7 @@ function podeRenovar(item, livro, hoje, multa) {
 }
 
 function calcularMulta(prazoDia, diaDevolucao) {
-  const atraso = Math.max(0, diaDevolucao - prazoDia + 1);
+  const atraso = Math.max(0, diaDevolucao - prazoDia);
   return Math.min(atraso * MULTA_POR_DIA, MULTA_MAXIMA);
 }
 

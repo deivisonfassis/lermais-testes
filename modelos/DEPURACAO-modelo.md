@@ -12,27 +12,27 @@
 
 - **Issue:** #[número]
 - **Regra violada:** RN12
-- **Ação que dispara o defeito:** [ex.: clicar em Registrar devolução]
-- **Breakpoint (arquivo e linha):** [ex.: regras.js, linha 66]
+- **Ação que dispara o defeito:** Clicar Registar Devolução
+- **Breakpoint (arquivo e linha):** regras.js, linha 66
 - **Valores que observei:**
-  - `prazoDia` = 
-  - `diaDevolucao` = 
-  - `atraso` = 
-- **Causa (com suas palavras):** [o que o código faz de errado]
+  - `prazoDia` = 14
+  - `diaDevolucao` = 14
+  - `atraso` = 1
+- **Causa (com suas palavras):** no calculo de dias e somado + 1 ao valor maximo total
 - **Linha antes:**
   ```js
-
+  const atraso = Math.max(0, diaDevolucao - prazoDia + 1);
   ```
 - **Linha depois:**
   ```js
-
+  const atraso = Math.max(0, diaDevolucao - prazoDia);
   ```
-- **Teste de confirmação (refiz os passos da Issue):** [Passou / Falhou]
+- **Teste de confirmação (refiz os passos da Issue):** Passou
 - **Testes de regressão (o que mais testei e o resultado):**
-  - 
-  - 
+  -
+  -
 - **Commit:** [mensagem do commit]
-- **Evidência:** [arraste o print do DevTools pausado no breakpoint]
+- **Evidência:** ''
 
 ---
 
@@ -40,26 +40,30 @@
 
 - **Issue:** #[número]
 - **Regra violada:** RN06
-- **Ação que dispara o defeito:** 
-- **Breakpoint (arquivo e linha):** 
+- **Ação que dispara o defeito:**
+- **Breakpoint (arquivo e linha):**
 - **Valores que observei:**
-  - `itens` (quantos e de que tipo) = 
-  - `contarAtivos(itens)` = 
-- **Causa (com suas palavras):** 
+  - `itens` (quantos e de que tipo) =
+  - `contarAtivos(itens)` =
+- **Causa (com suas palavras):**
 - **Linha antes:**
+
   ```js
 
   ```
+
 - **Linha depois:**
+
   ```js
 
   ```
+
 - **Teste de confirmação:** [Passou / Falhou]
 - **Testes de regressão:**
-  - 
-  - 
-- **Commit:** 
-- **Evidência:** 
+  -
+  -
+- **Commit:**
+- **Evidência:**
 
 ---
 
@@ -67,48 +71,56 @@
 
 - **Issue:** #[número]
 - **Regra violada:** RN11
-- **Ação que dispara o defeito:** 
-- **Breakpoint (arquivo e linha):** 
+- **Ação que dispara o defeito:**
+- **Breakpoint (arquivo e linha):**
 - **Valores que observei:**
-  - `item.renovado` = 
-- **Causa (com suas palavras):** 
+  - `item.renovado` =
+- **Causa (com suas palavras):**
 - **Linha antes:**
+
   ```js
 
   ```
+
 - **Linha depois:**
+
   ```js
 
   ```
+
 - **Teste de confirmação:** [Passou / Falhou]
 - **Testes de regressão:**
-  - 
-  - 
-- **Commit:** 
-- **Evidência:** 
+  -
+  -
+- **Commit:**
+- **Evidência:**
 
 ---
 
 ## Desafio — [nome do bug]
 
 - **Issue:** #[número]
-- **Regra violada:** 
-- **Ação que dispara o defeito:** 
-- **Breakpoint (arquivo e linha):** 
-- **Valores que observei:** 
-- **Causa (com suas palavras):** 
+- **Regra violada:**
+- **Ação que dispara o defeito:**
+- **Breakpoint (arquivo e linha):**
+- **Valores que observei:**
+- **Causa (com suas palavras):**
 - **Linha antes:**
+
   ```js
 
   ```
+
 - **Linha depois:**
+
   ```js
 
   ```
+
 - **Teste de confirmação:** [Passou / Falhou]
-- **Testes de regressão:** 
-- **Commit:** 
-- **Evidência:** 
+- **Testes de regressão:**
+- **Commit:**
+- **Evidência:**
 
 ---
 
